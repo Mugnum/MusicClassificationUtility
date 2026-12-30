@@ -20,8 +20,7 @@ Click on image to enlarge.
 - Press "Initialize..." and then "Save".
 
 ### License
-Music Classification Utility's application code and Python adapter are licensed under GNU Affero General Public License v3.0, see [LICENSE](https://github.com/Mugnum/MusicClassificationUtility/blob/master/LICENSE).  
-Copyright © 2026 Sergey Syrtsev.
+Music Classification Utility's application code and Python adapter are licensed under GNU Affero General Public License v3.0, see [LICENSE](https://github.com/Mugnum/MusicClassificationUtility/blob/master/LICENSE).
 
 ### Third-party notices
 This project utilizes [MAEST](https://github.com/palonso/MAEST) (Music Audio Efficient Spectrogram Transformer) by Pablo Alonso-Jiménez, Xavier Serra and Dmitry Bogdanov. First setup of this application downloads the upstream codebase (linked in [runtime-manifest.json](https://github.com/Mugnum/MusicClassificationUtility/blob/master/python/runtime-manifest.json)) into user's `runtime\vendor` directory. MAEST's source code is licensed under AGPL-3.0.
